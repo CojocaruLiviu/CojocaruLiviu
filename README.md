@@ -13,7 +13,7 @@
 
 **Back-end** ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
-**Data** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=000)
+**Data** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=000)
 
 **Mobile & tools** ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram_Mini_Apps-26A5E4?logo=telegram&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
@@ -21,6 +21,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| Birthday Manager *(private repo)* | Telegram Mini App + bot: automatic birthday messages at a chosen time (timezone-aware cron), day-before reminder, repeat button, RO/RU/EN, dark theme | Next.js, TypeScript, Supabase, Vercel |
 | [Gimnaziul Cașunca catalog](https://github.com/Gimnaziul-Casunca/GimnaziulCasunca) | Online grade book in use at a school: grades by IDNP without login, teacher/admin roles, CSV import. [Live demo](https://gimnaziulcasunca.vercel.app/), test IDNP `1234567890123` | React, Node.js, MongoDB, Vercel |
 | [routils](https://github.com/CojocaruLiviu/routils) | Python utilities for Romanian & Moldovan data: IDNP/CNP, IBAN, diacritics | Python, pytest, GitHub Actions |
 | [KanbanGitTest](https://github.com/CojocaruLiviu/KanbanGitTest) | Telegram bot that turns messages and photos into GitHub issues on a Kanban board | Node.js, GitHub API, Vercel |
