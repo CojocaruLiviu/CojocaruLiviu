@@ -21,6 +21,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Gimnaziul Cașunca catalog](https://github.com/Gimnaziul-Casunca/GimnaziulCasunca) | Online grade book in use at a school: grades by IDNP without login, teacher/admin roles, CSV import. [Live demo](https://gimnaziulcasunca.vercel.app/), test IDNP `1234567890123` | React, Node.js, MongoDB, Vercel |
 | [routils](https://github.com/CojocaruLiviu/routils) | Python utilities for Romanian & Moldovan data: IDNP/CNP, IBAN, diacritics | Python, pytest, GitHub Actions |
 | [KanbanGitTest](https://github.com/CojocaruLiviu/KanbanGitTest) | Telegram bot that turns messages and photos into GitHub issues on a Kanban board | Node.js, GitHub API, Vercel |
 | [RentBuyNumber](https://github.com/CojocaruLiviu/RentBuyNumber) | Telegram app for renting and buying phone numbers, with crypto top-up | React, Node.js, Prisma |
